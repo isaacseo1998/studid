@@ -3,8 +3,8 @@
   "short_name": "스터디드",
   "start_url": "./",
   "display": "standalone",
-  "theme_color": "#dadbff",
-  "background_color": "#dadbff",
+  "theme_color": "#060b1d",
+  "background_color": "#060b1d",
   "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }],
   "scope": "./"
 }

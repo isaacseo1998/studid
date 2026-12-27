@@ -480,3 +480,42 @@ section > .totals:first-child {
   line-height: 1.6;
   border-radius: 16px;
 }
+body{color-scheme:dark;background:#060b1d;color:#f7faff;--v:#8debff;--edge:1px solid #b5daff34;--glass:linear-gradient(135deg,#203154c9,#101931de 66%,#152242e0);--shadow:inset 0 1px 1px #ffffff15,0 14px 38px #0003}
+#sky{inset:0;background:radial-gradient(ellipse at 88% 60%,#21235b,transparent 55%),#060b1d;background-size:cover;background-position:center;overflow:hidden}
+body.space #sky:before{inset:0;clip-path:none;background:linear-gradient(transparent 55%,#060b1d 98%),url(orbit.webp) 50% 0/cover;width:max(100%,520px);height:max(340px,68vw);left:50%;transform:translateX(-50%);animation:floatPlanet 28s ease-in-out infinite alternate}
+body.space #sky:after{clip-path:none;inset:0;width:115px;height:1px;background:linear-gradient(90deg,transparent,#b4f7ff);box-shadow:0 0 6px #84c6ff80;animation:meteor 9s linear infinite;opacity:0}
+@keyframes floatPlanet{to{transform:translateX(-48%) translateY(-9px) scale(1.09)}}
+@keyframes meteor{0%,72%{opacity:0;transform:translate(-20vw,25vh) rotate(-25deg)}75%{opacity:.86}86%,100%{opacity:0;transform:translate(110vw,2vh) rotate(-25deg)}}
+body.slow #sky:before,body.slow #sky:after{animation:none}
+header b{font-size:20px;letter-spacing:.4px}
+header small{color:#8eefff;letter-spacing:1.4px;font:bold 10px ui-monospace,monospace;padding:4px 7px;border:1px solid #7cdeff66;border-radius:6px}
+header button,.title button{background:#0e183a9c;backdrop-filter:blur(14px)}
+.title{margin:42px 2px 18px;text-shadow:0 2px 10px #030514}
+.title label{background:#081331b3;padding:9px 12px;border-radius:18px;border:var(--edge)}
+main:has(.week) .title{margin-top:86px}
+main:has(.week) section:first-of-type{background:linear-gradient(120deg,#182343cb,#0a122bcc);backdrop-filter:blur(15px)}
+small,p,.week button,nav button{color:#b5c5df}
+mark,.week .yes{color:#9ff6ff;background:#50def51a}
+mark button{padding:0;background:none}
+.week b,em,input,select,.line button{background:#819aff19}
+.week button:last-child b,.active,.primary,nav button:nth-child(2){color:#03152e;background:linear-gradient(122deg,#b8ffff,#69d6ff 49%,#a7abff);box-shadow:0 0 22px #51defc32,inset 0 2px 3px #fff9}
+.week,.row+.row{border-color:#a8c2ff25}
+.totals strong{font-variant-numeric:tabular-nums;text-shadow:0 0 20px #88caff38}
+.totals div{color:#c5d4ee}.totals strong{color:white}
+nav{background:#0d1834ee;border-color:#95b8ff60}
+nav .on{color:var(--v)}
+dialog{background:linear-gradient(160deg,#18274afc,#090f24fa)}
+dialog:before{content:"";display:block;width:42px;height:4px;background:#a7bbdb75;border-radius:6px;margin:-7px auto 12px}
+dialog label{font-size:14px}dialog label input{width:68%}
+.del{color:#ff9eaa}
+.empty{background:none;text-align:left;width:100%;gap:12px;padding:4px 0}
+.empty small{display:block;margin-top:6px;line-height:1.5}
+.empty em{color:#86edff}
+.storage{background:none;color:#adbdd9;margin:0;font-size:12px}
+.bars i,.meter{background:linear-gradient(#91ffff,#518dfa 76%,#6656ef);box-shadow:0 0 12px #4dd9ff38}
+.bars{background:repeating-linear-gradient(0deg,transparent 0 30px,#94baff22 31px);border-radius:10px}
+.heat button{background:#6ae9fc}
+.photo header,.photo .title,.photo main>h2,.photo main>.line{background:#07122bd9}.photo .storage{background:#07122bd9}.photo{--glass:#0b1531e6}
+@media(min-width:600px){body.space #sky:before{height:65vw;background-size:100% auto}main{background:#060a1a42}}
+@media(max-width:355px){.title label{font-size:12px;padding:8px}header b{font-size:16px}header small{font-size:9px}.totals{gap:6px}}
+summary{padding:16px 0;cursor:pointer;color:#a8e9ff}details p{line-height:1.6;text-align:left}
