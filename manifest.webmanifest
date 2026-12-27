@@ -1,0 +1,10 @@
+{
+  "name": "스터디드 STUDID",
+  "short_name": "스터디드",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#dadbff",
+  "background_color": "#dadbff",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }],
+  "scope": "./"
+}
