@@ -870,3 +870,14 @@ body .skyMap .world{position:absolute;transform:translate(-50%,-50%);background:
 @media(prefers-reduced-motion:reduce){.starHome,.starlit,.world i{animation:none}}
 
 body dialog .readout p{text-align:center}body .legend{line-height:1.35}body .legend span{margin-left:auto}body .skyMap+ h2+p{margin:10px 0 16px}
+body .observatory{flex-direction:column;gap:2px}
+body .observatory .planet{width:min(330px,96%);height:auto}
+body .planetBtn svg.planet{width:126px;height:85px}
+.frontier{margin:18px 0 24px}
+.frontier p{font-size:12px;line-height:1.6}
+.routes{display:flex;justify-content:space-around;text-align:center;margin:12px 0}
+.routes button{display:grid;justify-items:center;font-size:13px;flex:1;gap:4px}
+.routes button[aria-pressed=true]{color:var(--mint)}
+.routes img,.routes i{width:55px;height:55px;display:grid;place-items:center;font-size:24px;font-style:normal}
+.routes small{line-height:1.6}
+body .skyMap .world img{width:var(--size);aspect-ratio:1;object-fit:contain;pointer-events:none}body .skyMap .world{color:var(--inkText)}
