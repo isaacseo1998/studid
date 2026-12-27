@@ -960,3 +960,11 @@ body .chips.recapTabs button[data-press]:enabled{box-shadow:none!important;opaci
 #cosmic .bodyTitle{top:calc(50px + var(--island))}
 #stageLabel{font-size:12px}
 #cosmic .skyFoot{bottom:calc(80px + var(--chin))}
+body .habit{touch-action:pan-y pinch-zoom;gap:3px}
+body .habit button.toggle{flex:0 0 44px;justify-content:center}
+body .habit button.habitName{flex:1;min-width:0;background:none;min-height:58px;text-align:left;justify-content:start;padding:4px;color:var(--inkText)}
+.habitName b,.habitName small{display:block;overflow-wrap:anywhere}
+.habitName b{font-size:17px}
+.habitName small{color:var(--tone);font-size:12px}
+body .habit button.quant svg{height:22px;width:22px;color:var(--mint)}
+body #revise input[type=color]{padding:3px;height:44px}
