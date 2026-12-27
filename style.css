@@ -609,3 +609,7 @@ header b .partner{font-weight:500}
 main .totals:not(:has(div:nth-child(3))){grid-template-columns:repeat(auto-fit,minmax(40%,1fr))}
 section:has(.empty){padding:15px}
 @media(max-height:740px){main:has(.week) .title{margin-top:48px}main{padding-top:calc(12px + env(safe-area-inset-top))}}
+.filter-empty{text-align:center;overflow-wrap:anywhere}
+.filter-empty p{margin:10px 0 15px;line-height:1.6}
+.filter-empty button{margin:auto;color:#a5edff;background:#274463}
+.account a{display:block;padding:14px 0;color:#83edff}
