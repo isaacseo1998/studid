@@ -881,3 +881,52 @@ body .planetBtn svg.planet{width:126px;height:85px}
 .routes img,.routes i{width:55px;height:55px;display:grid;place-items:center;font-size:24px;font-style:normal}
 .routes small{line-height:1.6}
 body .skyMap .world img{width:var(--size);aspect-ratio:1;object-fit:contain;pointer-events:none}body .skyMap .world{color:var(--inkText)}
+body nav{grid-template-columns:repeat(4,1fr);padding:0 5px;width:min(calc(100% - 24px),390px)}
+.viewing,.viewing body{overflow:hidden;overscroll-behavior:none}
+.viewing body nav{z-index:35;background:#101924e6;--mint:#85f2d3;--onMint:#0b2523;--muted:#c2cedb;border-color:#d0e9ff2a}
+.viewing body nav button.on:not(:nth-child(2)){color:var(--muted)}
+.viewing body nav button.universeTab{color:var(--mint)}
+.viewHidden nav{display:none}
+#cosmic{position:fixed;inset:0;overflow:hidden;isolation:isolate;z-index:30;background:radial-gradient(ellipse at 5% 32%,#1b2d4b88,transparent 45%),radial-gradient(ellipse at 98% 64%,#1939446e,transparent 44%),#030814;color:#f5fbff;touch-action:none;user-select:none;-webkit-user-select:none}
+#cosmic button{background:none;box-shadow:none;color:inherit;border:none;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 10px;font-weight:540;font-size:14px}
+#cosmic .far,#cosmic .near{position:absolute;top:-12.5%;left:-18%;width:136%;height:125%;max-width:none;pointer-events:none}
+.bodyFrame,.peers,.systemLines{position:absolute;top:45%;left:50%;width:min(94vw,72dvh,820px);aspect-ratio:1;pointer-events:none}
+.bodyFrame canvas{width:100%;height:100%;display:block;max-width:none;background-size:contain}
+#cosmic .trinkets{width:169%;position:absolute;left:-34.5%;top:-10.6%;pointer-events:none}
+#cosmic .trinkets svg{width:100%;height:auto;animation:none}
+#cosmic .gesture{position:absolute;inset:0;touch-action:none;z-index:1}
+#cosmic .peers{z-index:2;width:0;height:0}
+#cosmic .peers button{display:grid;position:absolute;gap:3px;padding:0;width:76px}
+#cosmic .peers img{width:64px;height:64px;object-fit:contain}
+#cosmic .peers b{font-size:12px;color:white;font-weight:500;text-shadow:0 1px 2px black}
+#cosmic .locked img{filter:brightness(.15) drop-shadow(-2px -1px 2px #8bd4ff)}
+.systemLines{border:1px solid #c3e2ff38;width:min(68vw,40.4dvh);transform:translate(-50%,-50%);border-radius:50%}
+.systemLines:before,.systemLines:after{content:"";position:absolute;inset:13%;border:1px solid #ffffff1a;border-radius:50%}
+.systemLines:after{inset:-14%}
+.skyHead,.skyFoot,.bodyTitle{position:absolute;z-index:3;left:50%;transform:translateX(-50%);width:min(100%,480px);text-align:center}
+.skyHead{display:flex;align-items:center;gap:5px;top:calc(8px + env(safe-area-inset-top));padding:0 10px}
+.skyHead span{flex:1}
+.bodyTitle{top:calc(8dvh + env(safe-area-inset-top));pointer-events:none}
+#cosmic #planetName{font-size:26px;font-weight:720;letter-spacing:-1px;pointer-events:auto}
+#stageLabel{font-size:14px;letter-spacing:.015em;color:#b0d5de}
+.skyFoot{bottom:calc(98px + env(safe-area-inset-bottom));display:grid;gap:8px;place-items:center}
+.zoomBar,.skyTools{display:flex;align-items:center;justify-content:center;gap:4px}
+#cosmic .zoomBar{border-radius:28px;background:#101b28b5;border:1px solid #abcfff30}
+#cosmic .zoomBar button{font-size:21px;min-width:44px}
+#cosmic #distance{font-size:13px;width:105px;font-variant-numeric:tabular-nums}
+#cosmic .skyTools button{font-size:13px;color:#daebf2}
+#cosmic .skyTools button:last-child,#cosmic #compare[aria-pressed=true]{color:#85f2d3}
+.immersive .skyHead,.immersive .skyFoot,.immersive .bodyTitle{display:none}
+.immersive .bodyFrame,.immersive .peers,.immersive .systemLines{top:50%}
+#cosmic.immersive .peers{pointer-events:none!important}
+.immersive .peers b{display:none}
+.mystery{display:grid;place-items:center;background:#000814;border-radius:15px}
+.mystery img{width:66%;animation:glimpse 2.5s ease-out both}
+@keyframes glimpse{from{filter:brightness(.15)}50%{filter:brightness(.91)}to{filter:brightness(.33)}}
+.slow .mystery img{animation:none}
+body dialog .market button[aria-pressed=true]{color:var(--mint)}
+@media(max-height:690px){.skyFoot{bottom:calc(83px + env(safe-area-inset-bottom));gap:0}.bodyTitle{top:calc(6dvh + env(safe-area-inset-top))}#cosmic #planetName{min-height:34px;font-size:21px}.bodyFrame,.peers,.systemLines{top:43%}}
+@media(max-height:520px){.skyFoot{bottom:78px;display:flex;justify-content:center}.bodyTitle{top:5px}.skyHead b{display:none}.bodyFrame,.peers,.systemLines{top:42%;max-width:59dvh}}
+#planetName svg{margin:4px 0 0 8px}
+#refreshVersion{position:fixed;top:calc(15px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);background:#84ebd1;color:#10242b;z-index:40;padding:10px 16px;border-radius:18px}
+.viewHidden #refreshVersion{display:none}
