@@ -519,3 +519,39 @@ dialog label{font-size:14px}dialog label input{width:68%}
 @media(min-width:600px){body.space #sky:before{height:65vw;background-size:100% auto}main{background:#060a1a42}}
 @media(max-width:355px){.title label{font-size:12px;padding:8px}header b{font-size:16px}header small{font-size:9px}.totals{gap:6px}}
 summary{padding:16px 0;cursor:pointer;color:#a8e9ff}details p{line-height:1.6;text-align:left}
+#stars{position:absolute;inset:0;width:100%;height:100%;max-width:none;border-radius:0;pointer-events:none}
+body.space #sky:after{display:none}
+body.space #sky:before{background:linear-gradient(transparent 50%,#060b1d 99%),url(orbit.webp) center top/cover}
+body{--glass:linear-gradient(118deg,#102039df,#0b1529e8);--edge:1px solid #93c9ff36}
+section,nav,.chips,dialog{border-radius:15px}
+header i{width:29px;height:29px}
+header b{font-size:17px;letter-spacing:1.1px}
+header button,.title button{border-radius:12px}
+.title label{border-radius:8px;font-variant-numeric:tabular-nums}
+main:has(.week) .title{margin-top:80px}
+main:has(.week) .panel{position:relative;background:linear-gradient(110deg,#162943d9,#091528d9);border-top-color:#95dfff77;padding:14px 18px 17px}
+.panel:before,.panel:after{content:'';position:absolute;top:-1px;height:2px;background:#85eaff;width:36px;left:22px;box-shadow:0 0 10px #5bd6ff90}
+.panel:after{width:5px;left:62px}
+.panel>.line{margin:4px 0 0}.panel .line small{font-size:11px;color:#96abc9;padding-left:9px;border-left:1px solid #89a0c577}
+mark{background:none;padding:0;font-size:12px}
+.telemetry{font-size:14px}
+.totals{gap:0;margin:18px 0 14px}
+.totals div{font-size:12px;padding:0 10px;min-width:0}
+.totals div:first-child{padding-left:0}
+.totals div:last-child{padding-right:0}
+.totals div+div{border-left:1px solid #97b3e62b}
+.totals strong{font-weight:600;letter-spacing:-1.4px;font-size:clamp(24px,7.5vw,34px)}
+.totals small{margin-bottom:2px;font-size:12px}
+.trace{display:block;width:100%;height:28px;margin-top:3px;overflow:visible}
+.trace polyline{stroke-dasharray:1;animation:plot .92s ease-out}
+@keyframes plot{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.week{padding-top:11px}.week button{gap:5px}.week b{border-radius:7px;line-height:26px;width:30px}
+.week .yes{background:#84dfed15}.week button:last-child b{background:#8ce5fa;color:#051e35}
+h2{margin:20px 2px 12px;font-size:18px}
+.row{padding:13px 0}.row em,.empty em{border-radius:10px;padding:10px}
+nav{border-radius:22px;bottom:calc(env(safe-area-inset-bottom) + 8px);padding:4px;background:#0c1932ef}
+nav button:nth-child(2){width:52px;height:52px;border-radius:16px}
+dialog{border-radius:22px 22px 0 0}
+.bars i{border-radius:4px 4px 0 0}
+.bars button:focus i{box-shadow:0 0 18px #52eeff99;outline:1px solid #c5fdff}
+@media(max-width:350px){.totals div{padding:0 5px}main:has(.week) .title{margin-top:65px}}
