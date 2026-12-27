@@ -653,3 +653,36 @@ button:enabled[data-press]{
  body:not(.slow) nav button:nth-child(2)[data-press]{translate:0 3px;scale:.955}
  body:not(.slow) button:enabled[data-press]::after{content:"";position:absolute;inset:-4px -2% 0;pointer-events:auto}
 }
+.habitHead h2{margin:16px 0}
+.habitHead button,.moreNum,.qnums button,.weekBoard .line button{background:#78bdff18;color:#aff6fc;border:1px solid #b9efff29;font-size:13px}
+.habitList,.weekBoard{padding:10px 14px}
+.habit,.toggle,.quant{display:flex;align-items:center}
+.habit{border-bottom:1px solid #c6f0ff1c;gap:6px}
+.habit:last-child{border:none}
+.habit .toggle,.habit .quant,.weekBoard .dotRow{background:none;box-shadow:none!important;border:0;color:#f5fbff}
+.habit .toggle{flex:1;justify-content:flex-start;text-align:left;padding:12px 0;gap:12px}
+.habit .toggle i{display:grid;place-items:center;width:32px;height:32px;flex:none;border-radius:12px;font:bold 20px system-ui;background:#ffffff08;border:1px solid #e8f6ff52;box-shadow:inset 0 1px 3px #010623aa}
+.habit .toggle[aria-pressed=true] i{background:var(--tone);color:#081a30;box-shadow:inset 0 2px 2px #fff9,0 0 18px color-mix(in srgb,var(--tone) 24%,transparent)}
+.habit .toggle b,.dotRow b{display:block;overflow-wrap:anywhere}
+.habit .toggle small,.dotRow small{color:var(--tone);font-size:11px;overflow-wrap:anywhere}
+.habit .quant{max-width:42%;font-size:13px;color:#bcd5ee;min-height:46px;padding:8px 2px;overflow-wrap:anywhere}
+.moreNum{margin:10px auto;width:100%}
+.qnums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.recapTabs button{padding:9px 3px;font-size:13px}
+.weekBoard .line button{font-size:22px;width:40px;padding:6px}
+.weekBoard .line button:disabled{opacity:.35}
+.dotGrid{display:grid;grid-template-columns:30% repeat(7,1fr) 11%;align-items:center;justify-items:center;width:100%;gap:0;padding:8px 4px}
+.dotGrid>:first-child{justify-self:start;text-align:left}
+.dotGrid small,.dotGrid strong{font-size:11px}
+.dotGrid strong,.dotGrid .now{color:#94f9e0}
+.weekBoard .dotRow{font-size:13px;min-height:54px;border-radius:12px}
+.weekBoard .dotRow[aria-pressed=true]{background:#9bcdff17;outline:1px solid #98caff33}
+.dotRow i{width:clamp(11px,3.3vw,15px);aspect-ratio:1;border-radius:50%;background:#c5dfff22}
+.dotRow i.later{background:transparent;border:1px dashed #bdd6f339}
+.dotRow i.lit{background:var(--tone);box-shadow:inset 0 2px 2px #fff8,0 0 10px color-mix(in srgb,var(--tone) 38%,transparent)}
+.individual h2{margin:6px 0 12px;overflow-wrap:anywhere}
+.spark{height:104px;display:grid;grid-template-columns:repeat(7,1fr)}
+.spark>div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;min-width:0}
+.spark small{font-size:11px;overflow-wrap:anywhere}
+.spark i{width:52%;min-height:2px;background:linear-gradient(#9cfff0,#6599ff);border-radius:7px 7px 2px 2px;transform-origin:bottom}
+@media(prefers-reduced-motion:no-preference){.spark i{animation:habitRise .55s both}.dotRow .lit{animation:habitRise .32s both}@keyframes habitRise{from{opacity:.2;transform:scaleY(.2)}}}
