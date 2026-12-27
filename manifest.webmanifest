@@ -1,6 +1,6 @@
 {
-  "name": "스터디드 STUDID",
-  "short_name": "스터디드",
+  "name": "디딧 DIDIT",
+  "short_name": "디딧",
   "start_url": "./",
   "display": "standalone",
   "theme_color": "#060b1d",
