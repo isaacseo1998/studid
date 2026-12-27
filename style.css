@@ -613,3 +613,26 @@ section:has(.empty){padding:15px}
 .filter-empty p{margin:10px 0 15px;line-height:1.6}
 .filter-empty button{margin:auto;color:#a5edff;background:#274463}
 .account a{display:block;padding:14px 0;color:#83edff}
+.recapTabs button{flex:1;white-space:nowrap}
+.recap{background:radial-gradient(ellipse at 105% 15%,#279c9566,transparent 54%),linear-gradient(145deg,#193854de,#09182ded);overflow:hidden}
+.recap strong{font-size:44px;color:#9efce6;font-weight:750;letter-spacing:-2px}
+.recap .score{overflow-wrap:anywhere;margin:15px 0}
+.score .meter{background:var(--c);box-shadow:0 0 14px var(--c);transform-origin:left}
+@media(prefers-reduced-motion:no-preference){
+.recap .score{animation:riseScore .6s var(--lag) both}
+.recap .meter{animation:fillScore 1s var(--lag) both}
+@keyframes riseScore{from{opacity:0;transform:translateY(12px)}}
+@keyframes fillScore{from{transform:scaleX(0)}}
+}
+.score .track{background:#ffffff24;border-radius:10px}.score .meter{margin-top:6px}.slow .score,.slow .score .meter{animation:none!important}
+.planetBtn,.observatory{display:flex;align-items:center;justify-content:space-between;background:radial-gradient(ellipse at 28% 55%,#18769a42,transparent 70%);width:100%;color:#c6f9ff}
+.planetBtn{padding:0 14px 0 0;margin:-6px 0 5px;border:1px solid #a7edff30;border-radius:20px}
+.planetBtn span,.observatory b{color:#ffe8ab;font-weight:750}
+.planet{width:110px;filter:drop-shadow(0 0 9px #55c4ff70)}
+.observatory .planet{width:51%}
+.market{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.market button{background:#a8dfff12;border:1px solid #acf2ff33;padding:12px;border-radius:16px;color:white;font-weight:bold}
+.market small{display:block;margin-top:4px;color:#ffdeb7}
+.market button:disabled{opacity:.6}
+@media(prefers-reduced-motion:no-preference){body:not(.slow) .planet{animation:orbitPlanet 5s ease-in-out infinite alternate}@keyframes orbitPlanet{from{transform:translateY(-3px) rotate(-4deg)}to{transform:translateY(3px) rotate(4deg)}}}
+.market button{display:flex;flex-direction:column;align-items:center;white-space:nowrap;gap:2px}.market small{font-size:12px}
