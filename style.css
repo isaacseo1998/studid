@@ -84,9 +84,6 @@ button {
   font-weight: 650;
   gap: 6px;
 }
-button:active {
-  transform: scale(0.96);
-}
 header,
 .line,
 .title,
@@ -636,3 +633,23 @@ section:has(.empty){padding:15px}
 .market button:disabled{opacity:.6}
 @media(prefers-reduced-motion:no-preference){body:not(.slow) .planet{animation:orbitPlanet 5s ease-in-out infinite alternate}@keyframes orbitPlanet{from{transform:translateY(-3px) rotate(-4deg)}to{transform:translateY(3px) rotate(4deg)}}}
 .market button{display:flex;flex-direction:column;align-items:center;white-space:nowrap;gap:2px}.market small{font-size:12px}
+/* A stationary hit surface surrounds each depressed control. */
+button:enabled{
+ -webkit-tap-highlight-color:transparent;
+ transition:translate 185ms cubic-bezier(.2,1.5,.45,1),scale 185ms cubic-bezier(.2,1.5,.45,1),box-shadow 140ms,filter 110ms;
+}
+button:enabled:not(.bars button,.heat button){
+ box-shadow:inset 0 1px 1px #fff5,inset 0 -2px 2px #0002,0 2px 0 #05132a99,0 4px 8px #020b222b
+}
+nav button:nth-child(2):enabled,button.primary:enabled{
+ box-shadow:inset 0 2px 2px #ffffffe6,inset 0 -3px 5px #275aba66,0 4px 0 #4162ac,0 8px 16px #298af55c;
+}
+button:enabled[data-press]{
+ transition:none!important;filter:brightness(.86) saturate(1.22);
+ box-shadow:inset 0 3px 6px #03153975,inset 0 -1px 1px #fff7,0 1px 0 #233967,0 2px 3px #02091844!important
+}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.slow) button:enabled[data-press]{translate:0 2px;scale:.974}
+ body:not(.slow) nav button:nth-child(2)[data-press]{translate:0 3px;scale:.955}
+ body:not(.slow) button:enabled[data-press]::after{content:"";position:absolute;inset:-4px -2% 0;pointer-events:auto}
+}
