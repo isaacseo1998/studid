@@ -968,3 +968,6 @@ body .habit button.habitName{flex:1;min-width:0;background:none;min-height:58px;
 .habitName small{color:var(--tone);font-size:12px}
 body .habit button.quant svg{height:22px;width:22px;color:var(--mint)}
 body #revise input[type=color]{padding:3px;height:44px}
+
+body .habit button.habitName{display:flex;align-items:center;justify-content:space-between;gap:10px}.habitName>div{min-width:0}.todayValue{max-width:46%;margin-left:auto;text-align:right;font-size:14px;color:var(--muted);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+body .habit em.starHome{background:none;border:0;padding:0;box-shadow:none}
