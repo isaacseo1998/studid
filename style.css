@@ -555,3 +555,8 @@ dialog{border-radius:22px 22px 0 0}
 .bars i{border-radius:4px 4px 0 0}
 .bars button:focus i{box-shadow:0 0 18px #52eeff99;outline:1px solid #c5fdff}
 @media(max-width:350px){.totals div{padding:0 5px}main:has(.week) .title{margin-top:65px}}
+header b{font-size:19px;line-height:1;letter-spacing:1px}
+header b i{width:43px;height:43px;box-shadow:0 0 19px #41adff42;border-radius:12px}
+header b .partner{font:500 9px system-ui;color:#b7cfea;letter-spacing:.05px;display:flex;gap:3px;align-items:center;margin-top:4px;padding:0;border:none;white-space:nowrap}
+.partner img{width:13px;height:13px}
+@media(max-width:360px){header{gap:5px}header b i{width:34px;height:34px}header button{padding:7px}header b{font-size:16px}header b .partner{font-size:8px}}
