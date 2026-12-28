@@ -1,4 +1,4 @@
-const key='studid-1798438717932'
+const key='studid-1798438891817'
 self.oninstall=e=>e.waitUntil(caches.open(key).then(c=>c.addAll(["index.html","style.css","app.js","icon.png","orbit.webp","logo.svg","kokplan.svg","manifest.webmanifest"].map(f=>new Request(new URL(f,self.registration.scope),{cache:"reload"})))).then(()=>self.skipWaiting()))
 self.onactivate=e=>e.waitUntil((async()=>{
  const old=(await caches.keys()).filter(k=>/^studid-[0-9]+$/.test(k)&&k!==key)
