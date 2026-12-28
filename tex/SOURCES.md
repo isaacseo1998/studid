@@ -14,3 +14,6 @@ NASA 자료는 일반적으로 저작권이 없어 상업 이용이 가능하다
 
 ## lumen.webp
 루멘 표면 지도(높이·광물색·수계). `scripts/bake-lumen.mjs` 가 고정 시드 수학 노이즈로 직접 생성한다(외부 자료 없음). `node bake-lumen.mjs` 후 `ffmpeg -i tex/lumen.png -lossless 1 tex/lumen.webp`.
+
+## graphics-v3
+lumen.webp는 scripts/bake-lumen.mjs의 연속 능선 높이장으로 다시 만들었다. 오로라 우주선은 GLSL로 직접 그렸다. 새 외부 자료 없음. day.jpg, relief.jpg, night.jpg는 바꾸지 않았다.
