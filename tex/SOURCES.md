@@ -11,3 +11,6 @@ NASA 자료는 일반적으로 저작권이 없어 상업 이용이 가능하다
 표기: "Imagery: NASA Earth Observatory / NASA GIBS. ASTER GDEM is a product of NASA and METI."
 확인 필요: 구름 지도는 NASA 페이지의 개별 이용 문구를 확인하지 못했고 NASA 일반 지침을 근거로 했다.
 | moon.jpg | LRO LROC 달 색상 지도 (CGI Moon Kit), NASA SVS 4720 / Arizona State University | https://svs.gsfc.nasa.gov/4720 | 2048x1024. 오로라·루멘의 바탕 지형으로 색을 바꿔 사용 |
+
+## lumen.webp
+루멘 표면 지도(높이·광물색·수계). `scripts/bake-lumen.mjs` 가 고정 시드 수학 노이즈로 직접 생성한다(외부 자료 없음). `node bake-lumen.mjs` 후 `ffmpeg -i tex/lumen.png -lossless 1 tex/lumen.webp`.
