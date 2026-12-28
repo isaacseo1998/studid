@@ -1002,3 +1002,5 @@ body .chips.recapTabs{grid-template-columns:repeat(auto-fit,minmax(4.2em,1fr))}
 .bars.summed button{min-width:0}
 .bars.summed small{white-space:nowrap;display:flex;justify-content:center;width:100%}
 .bars.summed button:first-child small{justify-content:flex-start}
+#saving{position:fixed;left:50%;transform:translateX(-50%);top:calc(10px + env(safe-area-inset-top));z-index:60;max-width:92vw;width:max-content;padding:9px 16px;border-radius:20px;background:#102031;color:#fff;border:1px solid #85f2d3;font-size:13px;text-align:center}
+#saving.failed{border-color:#ff9d9d;background:#3a1620}
