@@ -984,3 +984,21 @@ body dialog p.dust{text-align:center;color:var(--mint);font-weight:650;margin:0 
 #cosmic.previewing :is(.zoomBar,.skyTools){display:none}
 
 body dialog .decoRow{gap:12px}
+
+.quickList{display:flex;flex-direction:column;gap:6px;max-height:27dvh;overflow-y:auto;margin:6px 0}
+.quickList button{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:6px 14px;text-align:left;border:1px solid #abcfff30;border-radius:14px;flex-shrink:0}
+.quickList button[aria-pressed=true]{border-color:#85f2d3;background:#85f2d326}
+.quickAmount{display:flex;gap:8px;align-items:center}
+.quickAmount input{flex:1;min-width:0;min-height:48px;font-size:20px}
+.quickAmount .primary{width:auto;margin:0;padding:14px 22px;white-space:nowrap}
+.quickUnits[hidden]{display:none}
+.reward{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom));z-index:9;width:min(92vw,420px);min-height:56px;padding:10px 16px;border-radius:28px;background:#102031;color:#fff;border:1px solid #85f2d3}
+.reward b{color:#85f2d3;margin-left:6px;white-space:nowrap}
+/* 글자를 키우면 탭과 합계 칸이 다음 줄로 내려간다. */
+body .chips.recapTabs{grid-template-columns:repeat(auto-fit,minmax(4.2em,1fr))}
+.totals{display:flex;flex-wrap:wrap}
+.totals>*{flex:1 1 auto}
+.totals strong{white-space:nowrap}
+.bars.summed button{min-width:0}
+.bars.summed small{white-space:nowrap;display:flex;justify-content:center;width:100%}
+.bars.summed button:first-child small{justify-content:flex-start}
